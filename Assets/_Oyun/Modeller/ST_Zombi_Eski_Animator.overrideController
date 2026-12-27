@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ST_Zombi_Eski_Animator
+  m_Controller: {fileID: 9100000, guid: 4b70d9d40d6fc0141ba0a04d1c1dee1b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -5715294184964228797, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -3995868929879670707, guid: 7b37fb857b49a2542a5a406bd5ff5578, type: 3}
+  - m_OriginalClip: {fileID: -424268968841736242, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: 3954905208632325115, guid: 7b37fb857b49a2542a5a406bd5ff5578, type: 3}
+  - m_OriginalClip: {fileID: 7028215947811817550, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -2573437496537104789, guid: 7b37fb857b49a2542a5a406bd5ff5578, type: 3}
+  - m_OriginalClip: {fileID: 7397672838782377874, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -2078057560099566495, guid: 7b37fb857b49a2542a5a406bd5ff5578, type: 3}

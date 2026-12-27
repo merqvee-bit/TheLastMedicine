@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ST_Zombi_Kisa_Animator
+  m_Controller: {fileID: 9100000, guid: 4b70d9d40d6fc0141ba0a04d1c1dee1b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -5715294184964228797, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -4601736365471088254, guid: b197807089be6594390b181d66294f06, type: 3}
+  - m_OriginalClip: {fileID: -424268968841736242, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: 8906473715357915718, guid: b197807089be6594390b181d66294f06, type: 3}
+  - m_OriginalClip: {fileID: 7028215947811817550, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -8939854031519874448, guid: b197807089be6594390b181d66294f06, type: 3}
+  - m_OriginalClip: {fileID: 7397672838782377874, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -792992086827150392, guid: b197807089be6594390b181d66294f06, type: 3}

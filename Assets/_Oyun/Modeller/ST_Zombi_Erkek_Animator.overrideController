@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ST_Zombi_Erkek_Animator
+  m_Controller: {fileID: 9100000, guid: 4b70d9d40d6fc0141ba0a04d1c1dee1b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -5715294184964228797, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: 7652724363091516676, guid: d75951a3cfb53624e88a5f27ab4c8576, type: 3}
+  - m_OriginalClip: {fileID: -424268968841736242, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: 6782491070435837978, guid: d75951a3cfb53624e88a5f27ab4c8576, type: 3}
+  - m_OriginalClip: {fileID: 7028215947811817550, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: 7103283376139527180, guid: d75951a3cfb53624e88a5f27ab4c8576, type: 3}
+  - m_OriginalClip: {fileID: 7397672838782377874, guid: 30fcbb63070fe934b87a798a5aa4209d, type: 3}
+    m_OverrideClip: {fileID: -5266161352535334650, guid: d75951a3cfb53624e88a5f27ab4c8576, type: 3}

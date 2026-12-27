@@ -1,0 +1,388 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 717d4466ab8e8de41b84934b5014fc9c, type: 3}
+  m_Name: SesAyarlari
+  m_EditorClassIdentifier: Assembly-CSharp::SesAyarlari
+  surum: 5
+  ates:
+    klipler:
+    - {fileID: 8300000, guid: 3e1694746c104b64bbdcf8477340375d, type: 3}
+    - {fileID: 8300000, guid: 89a47fcc0741b6e47be3180b882676e2, type: 3}
+    - {fileID: 8300000, guid: 0dae388141d7be74d96aec338a9a8adf, type: 3}
+    seviye: 0.9
+  bosTetik:
+    klipler:
+    - {fileID: 8300000, guid: 66215a317963a6e438cee7331ca26a04, type: 3}
+    seviye: 0.5
+  sarjor:
+    klipler:
+    - {fileID: 8300000, guid: cbaeae8c351bee945baaf77c76d30fa2, type: 3}
+    seviye: 0.6
+  kovan:
+    klipler:
+    - {fileID: 8300000, guid: e80cf40b08c026445bb1829122ba5993, type: 3}
+    - {fileID: 8300000, guid: 2f8ba8befbfcb9b418b50dc15009a835, type: 3}
+    - {fileID: 8300000, guid: 8e6d1792f6ad95048a045a46437261dc, type: 3}
+    seviye: 0.25
+  kovanGecikmesi: 0.5
+  isabetEt:
+    klipler:
+    - {fileID: 8300000, guid: 942b6d935e294e04fa567405abc7ec30, type: 3}
+    - {fileID: 8300000, guid: d83728a33ec3cb84e8a1c4cfc232ac47, type: 3}
+    - {fileID: 8300000, guid: e30e4f3a05ce0a446b3b429cc801191f, type: 3}
+    seviye: 0.7
+  isabetBeton:
+    klipler:
+    - {fileID: 8300000, guid: faa9e20585fb8a74f9402533eba76e54, type: 3}
+    - {fileID: 8300000, guid: e6e5941a43375134db607fb9ff30bef0, type: 3}
+    seviye: 0.55
+  isabetMetal:
+    klipler:
+    - {fileID: 8300000, guid: b9b53cba540dc6340bb4636bee3d4366, type: 3}
+    - {fileID: 8300000, guid: bc6a097df9917094eb6af05de99c5e5d, type: 3}
+    seviye: 0.6
+  isabetTahta:
+    klipler:
+    - {fileID: 8300000, guid: 048abc2627ca2af4b9ec72e2ba9804de, type: 3}
+    - {fileID: 8300000, guid: eaa44ffb1d1a2f54a8c0d17a675e7be7, type: 3}
+    seviye: 0.6
+  isabetCam:
+    klipler:
+    - {fileID: 8300000, guid: 88beefaae3597e048b69ff3cf1e02c3e, type: 3}
+    seviye: 0.6
+  kopma:
+    klipler:
+    - {fileID: 8300000, guid: c25f91b3e5ec1234797dfe5a9bf96861, type: 3}
+    - {fileID: 8300000, guid: 0c5198f796481aa449950258523b8a26, type: 3}
+    seviye: 0.8
+  zombiDagilma:
+    klipler:
+    - {fileID: 8300000, guid: 8e2b75d151451944da74a7919d44d251, type: 3}
+    - {fileID: 8300000, guid: 52aac5dff6c5b5b41af88f8c2f0cacb3, type: 3}
+    seviye: 0.85
+  barikatVurus:
+    klipler:
+    - {fileID: 8300000, guid: 995d3e8febf653f4eb77568d15578995, type: 3}
+    seviye: 0.6
+  barikatKirilma:
+    klipler:
+    - {fileID: 8300000, guid: 06513d8a13929b04fa13df9434997d81, type: 3}
+    seviye: 0.9
+  sandikKirilma:
+    klipler:
+    - {fileID: 8300000, guid: 3708aeb28bc6579479b9cee5cf4fb8c2, type: 3}
+    seviye: 0.8
+  camKirilma:
+    klipler:
+    - {fileID: 8300000, guid: 23a5b3c5b409073428f2fb288e2b93df, type: 3}
+    seviye: 0.85
+  itme:
+    klipler:
+    - {fileID: 8300000, guid: 860cf65a628a1a14497bbc654de537f5, type: 3}
+    seviye: 0.7
+  hasar:
+    klipler:
+    - {fileID: 8300000, guid: fe7215e8321e7274ab0d09a39c452e0c, type: 3}
+    - {fileID: 8300000, guid: 3ed21e4881eaaf54992d98cd58b790cd, type: 3}
+    - {fileID: 8300000, guid: 8b1627fe2f236c645aa94a6b2a204ac5, type: 3}
+    seviye: 0.45
+  adimAsfalt:
+    klipler:
+    - {fileID: 8300000, guid: 16f6187fbbedb2c409fbf7151ada9187, type: 3}
+    - {fileID: 8300000, guid: 5e8fd88f697f76b418325bdea66a6dec, type: 3}
+    - {fileID: 8300000, guid: 396a4f9c759659d4f9d7366d7ee489ee, type: 3}
+    - {fileID: 8300000, guid: ae40545efcb033143be2c6fe5f5a87bb, type: 3}
+    seviye: 0.35
+  adimIc:
+    klipler:
+    - {fileID: 8300000, guid: 1295d186acffe4e44a7746e9c19c1e5a, type: 3}
+    - {fileID: 8300000, guid: b1166159cb5c69143942ea6596d2f873, type: 3}
+    - {fileID: 8300000, guid: d0b2f7dbcc1d0a049990ba05ded7f290, type: 3}
+    - {fileID: 8300000, guid: e1954bbcec592694bb2e725a522415a1, type: 3}
+    seviye: 0.35
+  adimKosu:
+    klipler:
+    - {fileID: 8300000, guid: 88f3b982a6142e048a6f25b9fa715d4e, type: 3}
+    - {fileID: 8300000, guid: 0b9afca10d66c9f49b69304dcb3f7996, type: 3}
+    - {fileID: 8300000, guid: 560c1ac847bfb504f90038d349a221c5, type: 3}
+    seviye: 0.45
+  kapiAc:
+    klipler:
+    - {fileID: 8300000, guid: c8917abbe2bac3044b1b9b28cda38657, type: 3}
+    seviye: 0.6
+  kapiKapa:
+    klipler:
+    - {fileID: 8300000, guid: 60ea77dc50d1c1c4ead1b437b0cccbc9, type: 3}
+    seviye: 0.6
+  kapiCift:
+    klipler:
+    - {fileID: 8300000, guid: 2119f3a876eff6440b1335c0792f0bfd, type: 3}
+    seviye: 0.6
+  kilitVurus:
+    klipler:
+    - {fileID: 8300000, guid: b203e82fd101f6b428a60cb365f3d574, type: 3}
+    seviye: 0.7
+  kilitKirilma:
+    klipler:
+    - {fileID: 8300000, guid: d12ce99b57f328d408fec678aa4dfa31, type: 3}
+    seviye: 0.8
+  fenerAl:
+    klipler:
+    - {fileID: 8300000, guid: 84e58738b47e8594298051f9b3d21cfd, type: 3}
+    seviye: 0.6
+  fenerTus:
+    klipler:
+    - {fileID: 8300000, guid: 744d7892c7b04474f9d1900e74d8f3bb, type: 3}
+    seviye: 0.45
+  evKapi:
+    klipler:
+    - {fileID: 8300000, guid: df5fa48182bc5b14286e0bbb43a17144, type: 3}
+    - {fileID: 8300000, guid: cc98cf8bdc4b3714b94918b47b27793d, type: 3}
+    seviye: 0.6
+  ilacAl:
+    klipler:
+    - {fileID: 8300000, guid: 3c901025ab890804fbc98b676fbe3663, type: 3}
+    seviye: 0.7
+  mermiAl:
+    klipler:
+    - {fileID: 8300000, guid: c992be074c744bd42b6d62d45c9e30b9, type: 3}
+    seviye: 0.6
+  nefesBitkin: {fileID: 8300000, guid: 4b3d0b45f7974c841824373983a6cd5d, type: 3}
+  nefesSeviyesi: 0.6
+  nefesSusmaOrani: 0.9
+  nabiz: {fileID: 8300000, guid: fab44e63b8fdf2c4695f6119d8594c9d, type: 3}
+  nabizKritik: {fileID: 8300000, guid: c6bac1bd0e3751c438054ad21679959c, type: 3}
+  nabizKritikEsigi: 10
+  nabizEsigi: 30
+  nabizSeviyesi: {x: 0.6, y: 1}
+  zombiInleme:
+    klipler:
+    - {fileID: 8300000, guid: b7ca9ce052f227646aa8c1791b70e35b, type: 3}
+    - {fileID: 8300000, guid: 4747948cbc590854eae7404fd7e25170, type: 3}
+    - {fileID: 8300000, guid: 6912ad1ba30653c4489cacd5ff415293, type: 3}
+    seviye: 0.5
+  zombiFarkEtme:
+    klipler:
+    - {fileID: 8300000, guid: 7ece1099c2107704bbda3ea10191b731, type: 3}
+    seviye: 0.8
+  zombiHazirlik:
+    klipler:
+    - {fileID: 8300000, guid: 8c4f884ba4c0ae0478026f7b5317e81b, type: 3}
+    seviye: 0.8
+  zombiSaldiri:
+    klipler:
+    - {fileID: 8300000, guid: 4fe87e4617f95a546a028557c02f79ca, type: 3}
+    seviye: 0.9
+  zombiSersem:
+    klipler:
+    - {fileID: 8300000, guid: 0eec164b0f58aa5488876647f3f55f8e, type: 3}
+    seviye: 0.6
+  zombiAzgin:
+    klipler:
+    - {fileID: 8300000, guid: 926b44967471b1a439bf6d9ba07f5827, type: 3}
+    - {fileID: 8300000, guid: 669178caa4e6f4742b5efa4d325dbbe0, type: 3}
+    seviye: 0.9
+  zombiInlemeDuvar:
+    klipler:
+    - {fileID: 8300000, guid: 4de0f51d815c2364ba10f6847216daad, type: 3}
+    - {fileID: 8300000, guid: 21be82f8220625445a31cfb1223c05e3, type: 3}
+    - {fileID: 8300000, guid: 9ea6620caa7541f44b6e8bb417d5436b, type: 3}
+    seviye: 0.5
+  zombiFarkEtmeDuvar:
+    klipler:
+    - {fileID: 8300000, guid: b438ac436ffbfdb46ab7b58f87fd9e4a, type: 3}
+    seviye: 0.8
+  zombiAzginDuvar:
+    klipler:
+    - {fileID: 8300000, guid: 9979c96a26cd1294c9be55faaa7fad2d, type: 3}
+    - {fileID: 8300000, guid: de85fc36eec1af246ab3d106e54bc817, type: 3}
+    seviye: 0.9
+  duvarArkasi: {x: 0.7, y: 14}
+  baskaKat: {x: 0.5, y: 10}
+  inlemeMenziliDuvar: 9
+  hastaInleme:
+    klipler:
+    - {fileID: 8300000, guid: fb03c3868b2eb4f4d9c0ed4bca8ca03d, type: 3}
+    - {fileID: 8300000, guid: 0853ad2104277cb4ab26110896aba021, type: 3}
+    - {fileID: 8300000, guid: cbd061ff51e23a84ba2c3415a25eba60, type: 3}
+    seviye: 0.5
+  jumpscare:
+    klipler:
+    - {fileID: 8300000, guid: 148afa094b4f753448a1c33278255dde, type: 3}
+    seviye: 0.85
+  inlemeAraligi: {x: 5, y: 12}
+  inlemeMenzili: 18
+  zombiYakala:
+    klipler:
+    - {fileID: 8300000, guid: 8b67421cee4d74a4bb3078906aebdffc, type: 3}
+    seviye: 0.9
+  zombiBogusma:
+    klipler:
+    - {fileID: 8300000, guid: 3ad14bf1c09a6c04799f83a21c0ab776, type: 3}
+    seviye: 0.8
+  zombiIsirma:
+    klipler:
+    - {fileID: 8300000, guid: 5ad8f497154ed5c489be33ade6605889, type: 3}
+    - {fileID: 8300000, guid: 29820631f8f7178439968ad0c3ad3f29, type: 3}
+    - {fileID: 8300000, guid: 5c72a49965da5b64db8e8dce0ef5f58d, type: 3}
+    seviye: 0.9
+  yakalaKurtulma:
+    klipler:
+    - {fileID: 8300000, guid: dd71bf6f953350a47906ab59e0a5aaba, type: 3}
+    seviye: 0.8
+  yakalaIrkilme:
+    klipler:
+    - {fileID: 8300000, guid: e69c62273dfcd314cb15e14bd1e75024, type: 3}
+    seviye: 0.8
+  yakalaNefes:
+    klipler:
+    - {fileID: 8300000, guid: 2965cd81307d0c340970da32b5163068, type: 3}
+    seviye: 0.8
+  yakalaRahatlama:
+    klipler:
+    - {fileID: 8300000, guid: c3366cb00f9c3cc4bba3e73ed4853152, type: 3}
+    seviye: 0.8
+  isikKesilme:
+    klipler:
+    - {fileID: 8300000, guid: e9b6486dbca29d741a4302bb2d1fbd19, type: 3}
+    seviye: 0.8
+  gerilimVurus:
+    klipler:
+    - {fileID: 8300000, guid: ef9ebd522cd0051498f8c09bc8431f62, type: 3}
+    seviye: 0.8
+  gerilimVurusAni: 0.42
+  uiGezin:
+    klipler:
+    - {fileID: 8300000, guid: a176932be4dee744787ac19e7c228ac3, type: 3}
+    seviye: 0.15
+  uiSec:
+    klipler:
+    - {fileID: 8300000, guid: 4fb56601d2796684ca888c17bff09c91, type: 3}
+    seviye: 0.22
+  uiGeri:
+    klipler:
+    - {fileID: 8300000, guid: 93dc014cb0db29a45b4fcf383e7b0a83, type: 3}
+    seviye: 0.2
+  sureUyari:
+    klipler:
+    - {fileID: 8300000, guid: 1166bf8e6d3806647a2ccbf08707da01, type: 3}
+    seviye: 0.6
+  kazanma:
+    klipler:
+    - {fileID: 8300000, guid: b61f15816a3128d429c2f54783f057aa, type: 3}
+    seviye: 0.7
+  kaybetme:
+    klipler:
+    - {fileID: 8300000, guid: 91fb5d71381fdc345917210ecb16d6b5, type: 3}
+    seviye: 0.7
+  sirenUzak:
+    klipler:
+    - {fileID: 8300000, guid: 93965a26bc5a23f4cab7de0b33ee07e4, type: 3}
+    seviye: 0.7
+  suru:
+    klipler:
+    - {fileID: 8300000, guid: b53b21b6a5af63042b51077cf45b2c36, type: 3}
+    seviye: 0.9
+  kalpDurma: {fileID: 0}
+  telsizKotuSon: {fileID: 8300000, guid: 56b2594444a884343be905e3392fa7b9, type: 3}
+  veronicaTelsiz2: {fileID: 8300000, guid: e408157f27c3dfb4cbfb5def6e259f22, type: 3}
+  oksuruk:
+    klipler:
+    - {fileID: 8300000, guid: 16cd9fc3e5390324db82d5504da52a1c, type: 3}
+    seviye: 0.6
+  muzikMenu: {fileID: 8300000, guid: 2d4a06bd624f7b645831693cd9d6d0f0, type: 3}
+  muzikMenuSeviyesi: 0.35
+  muzikGerilim: {fileID: 8300000, guid: 31a1b6f96b36da34e870d5a92f0a419f, type: 3}
+  muzikGerilimSeviyesi: 0.18
+  muzikGerilimSonDakika: 0.1
+  muzikSonDakika: {fileID: 8300000, guid: 8605819e28075844db4788469c5d2f4c, type: 3}
+  muzikSonDakikaSeviyesi: 0.2
+  muzikGecikmesi: 10
+  duraklatmaCarpani: 0.5
+  telsiz:
+  - kalanSure: 510
+    cumle: "Veronica... duyuyor musun? Dikkatli git k\u0131z\u0131m."
+    klip: {fileID: 8300000, guid: 2cf7f24314dc57d4691d7a9ecc7bf5ba, type: 3}
+  - kalanSure: 440
+    cumle: "Ana caddeden uzak dur. D\u0131\u015Far\u0131dan sesler geliyor."
+    klip: {fileID: 8300000, guid: ea20197c595169a409c9e47bdd9349f1, type: 3}
+  - kalanSure: 375
+    cumle: "\u0130la\xE7 hastanenin ikinci kat\u0131nda olmal\u0131. Beyaz dolaba
+      bak."
+    klip: {fileID: 8300000, guid: 94cd1de5457b72f42bf2ebc48c72791d, type: 3}
+  - kalanSure: 322
+    cumle: "Ate\u015Fim y\xFCkseliyor ama iyiyim. Yeter ki sen d\xF6n."
+    klip: {fileID: 8300000, guid: 16d2d70d419574e47b92457748f9751a, type: 3}
+  - kalanSure: 270
+    cumle: "Pencereden hastanenin k\u0131rm\u0131z\u0131 \u0131\u015F\u0131\u011F\u0131n\u0131
+      g\xF6r\xFCyorum. Oradas\u0131n, de\u011Fil mi?"
+    klip: {fileID: 8300000, guid: 8a35bd4f6679b7044a5e51d5ec39ea4c, type: 3}
+  - kalanSure: 218
+    cumle: "\xDC\u015F\xFCyorum... Baban olsayd\u0131 seni tek ba\u015F\u0131na g\xF6ndermezdi."
+    klip: {fileID: 8300000, guid: e41b5937c520eba4b84d70d42f8a1995, type: 3}
+  - kalanSure: 165
+    cumle: "Sesin gelmiyor art\u0131k. Yaln\u0131zca h\u0131\u015F\u0131rt\u0131
+      var."
+    klip: {fileID: 8300000, guid: d1dcc73bc7c98654fb283cb95b630f0f, type: 3}
+  - kalanSure: 105
+    cumle: "Veronica... g\xF6zlerim kapan\u0131yor. Biraz uyuyaca\u011F\u0131m."
+    klip: {fileID: 8300000, guid: 2f2f18cd81bb3424c8f53f6b8e856d8a, type: 3}
+  - kalanSure: 68
+    cumle: "Kap\u0131y\u0131 a\xE7\u0131k b\u0131rakt\u0131m. Eve gel."
+    klip: {fileID: 8300000, guid: 81e606f20cec2604bad8042ccce7b114, type: 3}
+  - kalanSure: 28
+    cumle: "K\u0131z\u0131m... buraday\u0131m... h\xE2l\xE2..."
+    klip: {fileID: 8300000, guid: e6bc08081347acf4489e4dac7d9cea92, type: 3}
+  - kalanSure: -1
+    cumle: "Buldun mu? \u015E\xFCk\xFCrler olsun. \u015Eimdi eve d\xF6n."
+    klip: {fileID: 8300000, guid: 14b06570bc0f6d547891e21299314e4d, type: 3}
+  telsizSeviyesi: 0.8
+  altYaziSuresi: 4
+  kayitsizAltYazi: 0
+  telsizCizirti: {fileID: 8300000, guid: 5bdc12710495adf4ab88c393f61fb329, type: 3}
+  acilis:
+  - {fileID: 8300000, guid: c103a2c6b4bb0ce4083499b19935457c, type: 3}
+  - {fileID: 8300000, guid: fafb56ce73d57cd4a803d1125d281d0e, type: 3}
+  - {fileID: 8300000, guid: 3726abbd3aed37b4ebdb9e6f9a36023c, type: 3}
+  acilisSeviyesi: 0.8
+  veronica:
+  - ad: Acilis_1
+    cumle: "Ate\u015Fin d\xFC\u015Fm\xFCyor. \u0130lac\u0131n bitti anne."
+    klip: {fileID: 8300000, guid: 09a8e38acecd1cf4fbba4859fe597ff1, type: 3}
+  - ad: Acilis_2
+    cumle: "\xC7abuk d\xF6nerim. Telsiz yan\u0131nda dursun."
+    klip: {fileID: 8300000, guid: a2083a6b20b954b449d64fa196b061e5, type: 3}
+  - ad: Cikis
+    cumle: "Dayan anne. Hemen d\xF6nece\u011Fim."
+    klip: {fileID: 8300000, guid: 60ded86104f4b5144876eaaa1c4277cc, type: 3}
+  - ad: Hastane
+    cumle: "Buras\u0131... \xE7ok sessiz."
+    klip: {fileID: 8300000, guid: 314148e317859484890c3a75539d7318, type: 3}
+  - ad: Karanlik
+    cumle: "Hi\xE7bir \u015Fey g\xF6remiyorum."
+    klip: {fileID: 8300000, guid: 5cb2b7fc78b2e5e48b5a3a633beb4209, type: 3}
+  - ad: Mermi
+    cumle: Mermim bitti!
+    klip: {fileID: 8300000, guid: efcd1f0bdf1f1ba4e92234aca8f51ffb, type: 3}
+  - ad: Ilac
+    cumle: Buldum! Dayan anne, geliyorum.
+    klip: {fileID: 8300000, guid: c7ad29e0ef29cb64a8dfe615b195ce76, type: 3}
+  - ad: Final
+    cumle: "Geldim anne. S\xF6z vermi\u015Ftim."
+    klip: {fileID: 8300000, guid: f92b576eeaf6a1e4391b23190aed8bfb, type: 3}
+  - ad: Telsiz
+    cumle: Anne?.. Anne, duyuyor musun? Geliyorum...
+    klip: {fileID: 8300000, guid: b96efcd5d75c57a47bbb0b082c206240, type: 3}
+  veronicaSeviyesi: 0.85
+  veronicaYaziSuresi: 2.6
+  cizirtiSeviyesi: 0.15
+  cizirtiSuresi: 3

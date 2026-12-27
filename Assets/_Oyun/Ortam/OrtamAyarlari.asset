@@ -1,0 +1,405 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc711d3c1c77d4b4ea6840f9ff90cb94, type: 3}
+  m_Name: OrtamAyarlari
+  m_EditorClassIdentifier: Assembly-CSharp::OrtamAyarlari
+  surum: 7
+  ayRengi: {r: 0.58, g: 0.68, b: 0.86, a: 1}
+  aySiddeti: 1
+  ayGolgeGucu: 0.75
+  sisRengi: {r: 0.17, g: 0.215, b: 0.255, a: 1}
+  sisBaslangici: 3
+  sisBitisi: 70
+  ortamRengi: {r: 0.22, g: 0.26, b: 0.33, a: 1}
+  bolgeler:
+  - ad: Hastane_Caddesi
+    merkez: {x: 45, y: 3, z: -2}
+    boyut: {x: 14, y: 10, z: 66}
+    yumusaklik: 10
+    sisRengi: {r: 0.15, g: 0.19, b: 0.235, a: 1}
+    sisBaslangici: 2.5
+    sisBitisi: 66
+    ortamRengi: {r: 0.2, g: 0.24, b: 0.31, a: 1}
+    yerSisiCarpani: 1.3
+  - ad: Hastane_Onu
+    merkez: {x: 45, y: 3, z: 41.5}
+    boyut: {x: 36, y: 10, z: 11}
+    yumusaklik: 8
+    sisRengi: {r: 0.19, g: 0.18, b: 0.2, a: 1}
+    sisBaslangici: 3
+    sisBitisi: 62
+    ortamRengi: {r: 0.22, g: 0.23, b: 0.29, a: 1}
+    yerSisiCarpani: 1.2
+  - ad: Carsi_Sokagi
+    merkez: {x: -25, y: 3, z: -5}
+    boyut: {x: 14, y: 10, z: 62}
+    yumusaklik: 8
+    sisRengi: {r: 0.16, g: 0.2, b: 0.215, a: 1}
+    sisBaslangici: 2.5
+    sisBitisi: 60
+    ortamRengi: {r: 0.2, g: 0.245, b: 0.3, a: 1}
+    yerSisiCarpani: 1.15
+  - ad: Ust_Sokak
+    merkez: {x: 10, y: 3, z: 30}
+    boyut: {x: 78, y: 10, z: 14}
+    yumusaklik: 8
+    sisRengi: {r: 0.175, g: 0.175, b: 0.185, a: 1}
+    sisBaslangici: 2
+    sisBitisi: 52
+    ortamRengi: {r: 0.215, g: 0.22, b: 0.27, a: 1}
+    yerSisiCarpani: 0.6
+  - ad: Meydan
+    merkez: {x: 9, y: 3, z: -5}
+    boyut: {x: 30, y: 10, z: 54}
+    yumusaklik: 10
+    sisRengi: {r: 0.18, g: 0.225, b: 0.27, a: 1}
+    sisBaslangici: 4
+    sisBitisi: 80
+    ortamRengi: {r: 0.225, g: 0.265, b: 0.34, a: 1}
+    yerSisiCarpani: 1.5
+  - ad: Ev_Ici
+    merkez: {x: -60, y: 1.6, z: -51.1}
+    boyut: {x: 9.4, y: 3.4, z: 9.4}
+    yumusaklik: 0.6
+    sisRengi: {r: 0.12, g: 0.105, b: 0.095, a: 1}
+    sisBaslangici: 7
+    sisBitisi: 45
+    ortamRengi: {r: 0.27, g: 0.235, b: 0.2, a: 1}
+    yerSisiCarpani: 0
+  - ad: Hastane_Ici
+    merkez: {x: 45, y: 1.75, z: 58.1}
+    boyut: {x: 35.4, y: 3.7, z: 21.4}
+    yumusaklik: 0.6
+    sisRengi: {r: 0.1, g: 0.13, b: 0.12, a: 1}
+    sisBaslangici: 1.5
+    sisBitisi: 26
+    ortamRengi: {r: 0.16, g: 0.2, b: 0.19, a: 1}
+    yerSisiCarpani: 0
+  - ad: Hastane_Kat1_Ici
+    merkez: {x: 45, y: 5.6, z: 58.1}
+    boyut: {x: 35.4, y: 4, z: 21.4}
+    yumusaklik: 0.8
+    sisRengi: {r: 0.095, g: 0.12, b: 0.1, a: 1}
+    sisBaslangici: 1.5
+    sisBitisi: 27
+    ortamRengi: {r: 0.13, g: 0.16, b: 0.15, a: 1}
+    yerSisiCarpani: 0
+  - ad: Hastane_Kat2_Ici
+    merkez: {x: 45, y: 10.1, z: 58.1}
+    boyut: {x: 35.4, y: 5, z: 21.4}
+    yumusaklik: 0.8
+    sisRengi: {r: 0.075, g: 0.1, b: 0.13, a: 1}
+    sisBaslangici: 2
+    sisBitisi: 28
+    ortamRengi: {r: 0.1, g: 0.13, b: 0.165, a: 1}
+    yerSisiCarpani: 0
+  bolgeGecisHizi: 3
+  gokTepeRengi: {r: 0.05, g: 0.07, b: 0.105, a: 1}
+  gokSisBandi: 0.1
+  gokSisYuksekligi: 0.35
+  ayDiskRengi: {r: 0.8, g: 0.86, b: 0.9, a: 1}
+  ayBoyu: 2.6
+  ayHalesi: 0.2
+  bulutRengi: {r: 0.075, g: 0.095, b: 0.13, a: 1}
+  bulutAyKenari: {r: 0.2, g: 0.23, b: 0.28, a: 1}
+  bulutOrtusu: 0.5
+  bulutHizi: 0.012
+  yildizYogunlugu: 0.15
+  yildizParlakligi: 0.28
+  siluetRengi: {r: 0.1, g: 0.125, b: 0.15, a: 1}
+  siluetYuksekligi: 0.07
+  siluetKoyulugu: 0.45
+  siluetPencereSikligi: 0.04
+  siluetPencereRengi: {r: 0.55, g: 0.38, b: 0.2, a: 1}
+  yerSisiRengi: {r: 0.3, g: 0.35, b: 0.4, a: 1}
+  yerSisiAlfa: 0.24
+  yerSisiYuksekligi: 0.3
+  yerSisiOlcegi: 0.09
+  yerSisiKayma: {x: 0.35, y: 0.12}
+  yerSisiIsikEtkisi: 0.05
+  yerSisiYakinSolma: 2.5
+  yerSisiKademe: 8
+  yerSisiTitrek: 0.9
+  yerSisiUstAlfa: 0.5
+  yerSisiKatman: 4
+  lambaRengi: {r: 1, g: 0.72, b: 0.4, a: 1}
+  lambaSiddeti: 60
+  lambaMenzili: 12
+  huzmeRengi: {r: 1, g: 0.74, b: 0.45, a: 1}
+  huzmeGucu: 0.075
+  huzmeAltYaricap: 1.5
+  huzmeDikeySonme: 2.4
+  huzmeKenarSonme: 4.5
+  huzmeKademe: 10
+  huzmeDipBas: 3
+  huzmeDipBoy: 6
+  huzmeDipEnAz: 0.3
+  haleGucu: 0.32
+  haleBoyutu: 0.55
+  haleSisDirenci: 0.55
+  hacHaleRengi: {r: 1, g: 0.12, b: 0.08, a: 1}
+  hacHaleGucu: 0.45
+  hacHaleBoyutu: 4
+  hacHaleSisDirenci: 0.8
+  tepeHaleBoyutu: 1
+  yansimaRengi: {r: 1, g: 0.7, b: 0.4, a: 1}
+  yansimaGucu: 0.45
+  yansimaEni: 0.55
+  yansimaBoyu: 1.3
+  suBirikintisiOrani: 0.55
+  tozAdedi: 18
+  tozRengi: {r: 1, g: 0.82, b: 0.6, a: 0.7}
+  parlayanHaleler:
+  - ad: Kadran
+    materyal: M_SaatKulesi_Kadran_Isik
+    renk: {r: 0.8, g: 0.88, b: 0.82, a: 1}
+    boyut: 1.3
+    guc: 0.35
+    sisDirenci: 0.8
+    enCok: 4
+    cizirdar: 0
+    yuzeyde: 1
+    enOrani: 1
+  - ad: Eczane
+    materyal: M_Eczane_Detay_Isik
+    renk: {r: 0.25, g: 1, b: 0.5, a: 1}
+    boyut: 1.5
+    guc: 0.5
+    sisDirenci: 0.7
+    enCok: 2
+    cizirdar: 0
+    yuzeyde: 0
+    enOrani: 1
+  - ad: Market
+    materyal: M_Market_Detay_Isik
+    renk: {r: 0.27, g: 0.89, b: 0.93, a: 1}
+    boyut: 1.1
+    guc: 0.22
+    sisDirenci: 0.6
+    enCok: 1
+    cizirdar: 1
+    yuzeyde: 1
+    enOrani: 2.6
+  - ad: Neon
+    materyal: M_Tabela*_Isik
+    renk: {r: 1, g: 0.25, b: 0.6, a: 1}
+    boyut: 1.3
+    guc: 0.5
+    sisDirenci: 0.6
+    enCok: 2
+    cizirdar: 1
+    yuzeyde: 0
+    enOrani: 1
+  atesAdlari:
+  - Varil_Ates
+  - VarilAtes
+  - Ates_
+  alevAdedi: 14
+  kivilcimAdedi: 8
+  dumanAdedi: 4
+  alevBoyu: 0.38
+  alevRengi: {r: 1, g: 0.62, b: 0.2, a: 1}
+  kivilcimRengi: {r: 1, g: 0.55, b: 0.2, a: 1}
+  dumanRengi: {r: 0.06, g: 0.06, b: 0.065, a: 0.22}
+  atesHaleRengi: {r: 1, g: 0.5, b: 0.18, a: 1}
+  atesHaleGucu: 0.3
+  atesHaleBoyutu: 0.8
+  titreyenLambalar:
+  - Lamba_Ev_4
+  - Lamba_Hastane_2
+  - Lamba_Carsi_3
+  sonenLambalar:
+  - Lamba_Hastane_2
+  titremeDerinligi: 0.35
+  titremeHizi: 9
+  sonmeAraligi: 7
+  sonmeSuresi: 0.6
+  floresanTitreyenler:
+  - Isik_Koridor
+  - Isik_Sacak
+  floresanAraligi: 5
+  katIsiklari:
+  - isaret: Isaret_Isik_K1_1
+    renk: {r: 0.82, g: 1, b: 0.9, a: 1}
+    siddet: 5
+    menzil: 10
+    titreme: 1
+    levha: 2.2
+    oda: 0
+  - isaret: Isaret_Isik_K1_2
+    renk: {r: 0.82, g: 1, b: 0.9, a: 1}
+    siddet: 5.5
+    menzil: 10
+    titreme: 2
+    levha: 2.2
+    oda: 1
+  - isaret: Isaret_Isik_K1_3
+    renk: {r: 0.86, g: 0.98, b: 0.86, a: 1}
+    siddet: 4
+    menzil: 10
+    titreme: 0
+    levha: 1.8
+    oda: 1
+  - isaret: Isaret_Isik_K2_1
+    renk: {r: 0.5, g: 0.72, b: 1, a: 1}
+    siddet: 2.6
+    menzil: 10
+    titreme: 0
+    levha: 0.7
+    oda: 0
+  - isaret: Isaret_Isik_K2_2
+    renk: {r: 0.5, g: 0.72, b: 1, a: 1}
+    siddet: 2.6
+    menzil: 10
+    titreme: 3
+    levha: 0.7
+    oda: 0
+  - isaret: Isaret_Isik_K2_3
+    renk: {r: 0.5, g: 0.72, b: 1, a: 1}
+    siddet: 2.6
+    menzil: 10
+    titreme: 0
+    levha: 0.7
+    oda: 1
+  - isaret: Isaret_Isik_Merdiven_0
+    renk: {r: 0.62, g: 0.85, b: 0.9, a: 1}
+    siddet: 2.4
+    menzil: 6.5
+    titreme: 1
+    levha: 0
+    oda: 0
+  - isaret: Isaret_Isik_Merdiven_1
+    renk: {r: 0.62, g: 0.85, b: 0.9, a: 1}
+    siddet: 2.4
+    menzil: 6.5
+    titreme: 0
+    levha: 0
+    oda: 0
+  - isaret: Isaret_Isik_Merdiven_2
+    renk: {r: 0.55, g: 0.78, b: 1, a: 1}
+    siddet: 2.2
+    menzil: 6.5
+    titreme: 3
+    levha: 0
+    oda: 0
+  - isaret: Isaret_Isik_Merdiven_3
+    renk: {r: 0.55, g: 0.78, b: 1, a: 1}
+    siddet: 2.2
+    menzil: 6.5
+    titreme: 0
+    levha: 0
+    oda: 0
+  kat1LambaParlakligi: 0.25
+  kat2LambaParlakligi: 0.04
+  ilacIsikRengi: {r: 1, g: 0.82, b: 0.45, a: 1}
+  ilacIsikSiddeti: 2.2
+  ilacIsikMenzili: 5
+  ilacHaleGucu: 0.35
+  ilacHaleBoyutu: 0.7
+  gozIsikSiddeti: 22
+  gozIsikKat1: 0.45
+  gozIsikMenzili: 22
+  gozIsikRengi: {r: 0.62, g: 0.8, b: 1, a: 1}
+  kat2Karanlik: 1
+  kat2OrtamRengi: {r: 0.08, g: 0.1, b: 0.13, a: 1}
+  kat2SisRengi: {r: 0.016, g: 0.022, b: 0.03, a: 1}
+  kat2SisBitisi: 24
+  kat2IsikPayi: 0.4
+  kat2IsikMenzili: 5.5
+  kat2AyPayi: 0.1
+  kat2GozSiddeti: 10
+  kat2GozMenzili: 7.5
+  ilacKesintisi: 1
+  kesintiCakma: 0.5
+  kesintiSuresi: 2
+  acilRenk: {r: 1, g: 0.3, b: 0.2, a: 1}
+  acilGuc: 0.8
+  evIsikRengi: {r: 1, g: 0.7, b: 0.42, a: 1}
+  evIsikSiddeti: 4.5
+  evIsikMenzili: 8
+  evIsikUzakligi: 16
+  evOrtamRengi: {r: 0.27, g: 0.265, b: 0.275, a: 1}
+  gozIsikEv: 0.35
+  evKapiIsigi: 1
+  evKapiRengi: {r: 1, g: 0.55, b: 0.08, a: 1}
+  evKapiSiddeti: 8
+  evKapiMenzili: 5.5
+  evKapiUzakligi: 40
+  evSizintiGucu: 1.1
+  evKapiHaleGucu: 1.6
+  evKapiHaleBoyutu: 3.4
+  evKapiHaleSisDirenci: 0.9
+  erzakIsimasi: 0.75
+  erzakHaleGucu: 1
+  erzakHaleBoyutu: 3
+  erzakGolgeIsimasi: 0.12
+  esyaPariltisi: 1
+  esyaRengi: {r: 1, g: 0.52, b: 0.02, a: 1}
+  esyaNabizSuresi: 1.8
+  esyaIsimasi: 1
+  esyaHaleGucu: 1
+  esyaHaleBoyutu: 0.6
+  ilacPariltiRengi: {r: 1, g: 0.56, b: 0.16, a: 1}
+  sandikPayi: 0.02
+  evOdaIsiklari: 1
+  evOdaRengi: {r: 1, g: 0.68, b: 0.38, a: 1}
+  salonSiddeti: 4
+  salonMenzili: 5.5
+  veronicaOdasiSiddeti: 2.2
+  veronicaOdasiMenzili: 4.5
+  fenerZombiSiniri: 3
+  fenerEnAz: 0.1
+  fenerUyumHizi: 7
+  hacSisDirenci: 0.9
+  isikliPencereler:
+  - {x: 8, y: 13.8}
+  - {x: -12, y: 17.8}
+  - {x: 12, y: 21.8}
+  - {x: -4, y: 21.8}
+  isikliPencereRengi: {r: 0.62, g: 0.78, b: 0.72, a: 1}
+  isikliPencereGucu: 0.8
+  polisRenk1: {r: 0.25, g: 0.35, b: 1, a: 1}
+  polisRenk2: {r: 1, g: 0.15, b: 0.12, a: 1}
+  polisSiddeti: 9
+  polisHizi: 2.2
+  ambulansRenk1: {r: 1, g: 0.2, b: 0.15, a: 1}
+  ambulansRenk2: {r: 0.9, g: 0.92, b: 1, a: 1}
+  ambulansSiddeti: 7
+  ambulansHizi: 1.4
+  pencereRengi: {r: 1, g: 0.68, b: 0.36, a: 1}
+  pencereGucu: 2
+  pencereIcRengi: {r: 0.4, g: 0.52, b: 0.72, a: 1}
+  pencereIcGucu: 0.2
+  ucusanAdedi: 26
+  ruzgar: {x: 1.6, y: 0, z: 0.9}
+  ruzgarSertligi: 1.2
+  ucusanRengi: {r: 0.68, g: 0.64, b: 0.56, a: 1}
+  ruzgarSesi: {fileID: 8300000, guid: 9bc57cacedb45e54f91a3648159d02ce, type: 3}
+  ruzgarDuzeyi: 0.1
+  ruzgarIcDuzeyi: 0.03
+  floresanUgultusu: {fileID: 8300000, guid: 69cee70987be34e4bbcf3ff5c23ac2db, type: 3}
+  floresanDuzeyi: 0.08
+  floresanKatOrani: {x: 1, y: 0.35}
+  tabelaCizirtisi: {fileID: 8300000, guid: 4379574cf8626a24d8b8a982e36362b5, type: 3}
+  tabelaDuzeyi: 0.12
+  varilAtesSesi: {fileID: 8300000, guid: d8aef93fb8da32d44862106436b87cc1, type: 3}
+  varilAtesDuzeyi: 0.2
+  hastaneIcSesi: {fileID: 8300000, guid: 14735affae8ad5b4da9597c702acf1b5, type: 3}
+  hastaneIcDuzeyi: 0.1
+  sesGecisHizi: 0.12
+  uzakSesler:
+  - {fileID: 8300000, guid: 82a0e98a454ccde4087c1de300dbd19a, type: 3}
+  - {fileID: 8300000, guid: 8c53f168602a7d84baa08a4e2cf145aa, type: 3}
+  - {fileID: 8300000, guid: aeada01a451c3e34599e059a9abbea82, type: 3}
+  - {fileID: 8300000, guid: 6ad6175d6a6385b499207d5e92991bda, type: 3}
+  uzakDuzeyi: 0.25
+  uzakSesAraligi: {x: 14, y: 40}

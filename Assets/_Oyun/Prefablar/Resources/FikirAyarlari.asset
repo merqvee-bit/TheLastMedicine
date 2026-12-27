@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d25c122e01954c546a562db98516742f, type: 3}
+  m_Name: FikirAyarlari
+  m_EditorClassIdentifier: Assembly-CSharp::FikirAyarlari
+  surum: 5
+  zombiTipleri: 1
+  egilme: 1
+  egikHiz: 1.6
+  egikBoy: 1.1
+  egikGorusCarpani: 0.5
+  egikSezme: 1.2
+  arkadanSersem: 4
+  bandaj: 1
+  bandajCani: 25
+  kalkanZombi: 1
+  kalkmaSansi: 0.3
+  yerdeSuresi: 3.5
+  kalkinceCan: 0.4
+  mermiAyari: 1
+  mermiEsigi: 36
+  azMermi: 10
+  bolMermi: 1
+  baslangicYedek: 60
+  kutuMermisi: 18
+  yolKutulari: 1
+  pusula: 1
+  girilenEvler: 1
+  evKapiAraligi: 22
+  evSimgesiMesafesi: 70
+  yakalama: 1
+  yakalayanOrani: 0.25
+  yakalamaAcisi: 70
+  yakalamaUzakligi: 0.55
+  yakalamaHasari: 8
+  kurtulmaIsabeti: 3
+  kurtulmaIsabetiDayanikli: 4
+  kurtulmaItmesi: 6
+  yakalamaEnCok: 5
+  yakalamaArasi: 8
+  dayanikliZombi: 1
+  dayanikliOrani: 0.25
+  dayanikliCan: 90
+  dayanikliKafa: 100
+  dayanikliSendeleme: 0.6
+  dayanikliRenk: {r: 1, g: 0.6, b: 0.54, a: 1}
+  azginlasma: 1
+  azginSure: 6
+  azginHiz: 1.35
+  azginHazirlik: 0.7
+  yeniZombi: 1
+  yeniZombiAraligi: {x: 40, y: 70}
+  yeniZombiUzakligi: {x: 20, y: 35}
+  izleyenZombi: 1
+  jumpscare: 1
+  jumpscareCanSiniri: 25
+  hastalar: 1
+  duvarSesi: 1
+  finalSahnesi: 1
+  katGostergesi: 1
+  hastaneYolu: 1

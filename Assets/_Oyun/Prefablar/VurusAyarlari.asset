@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64a94d3f42f98b449bb869ac4544f0b, type: 3}
+  m_Name: VurusAyarlari
+  m_EditorClassIdentifier: Assembly-CSharp::VurusAyarlari
+  kameraGeriTepme: 1.4
+  kameraDonusHizi: 14
+  kolGeriKayma: 0.05
+  kolGeriDonme: 7
+  kolDonusHizi: 12
+  kovanHizi: 1.8
+  parlamaSuresi: 0.06
+  kanParcacigi: 7
+  tozParcacigi: 5
+  kivilcimParcacigi: 6
+  kanRengi: {r: 0.28, g: 0.03, b: 0.02, a: 1}
+  tozRengi: {r: 0.55, g: 0.52, b: 0.46, a: 1}
+  kivilcimRengi: {r: 1, g: 0.8, b: 0.35, a: 1}
+  zombiGeriItme: 0.3
+  sendelemeSuresi: 0.25
+  sarsinti: 1
+  atesSarsintisi: 0.08
+  hasarSarsintisi: 0.35
+  kopmaSarsintisi: 0.15
+  kopmaDonmasi: 0.03
+  olumDonmasi: 0.05
+  kirikOmru: 6
+  azamiKirik: 60
+  kirikHizi: 3.5
+  kopmaParcacigi: 14
+  atisSesi: {fileID: 0}
+  isabetSesi: {fileID: 0}
+  duvarSesi: {fileID: 0}
+  kopmaSesi: {fileID: 0}
+  sesSeviyesi: 0.8
+  parcalar:
+  - ad: Kafa
+    can: 20
+    carpan: 2
+    olumcul: 1
+    kirik: 4
+  - ad: Govde
+    can: 55
+    carpan: 0.8
+    olumcul: 1
+    kirik: 6
+  - ad: Kalca
+    can: 45
+    carpan: 0.8
+    olumcul: 1
+    kirik: 3
+  - ad: Kol_Ust_L
+    can: 25
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Kol_Ust_R
+    can: 25
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Kol_Alt_L
+    can: 18
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Kol_Alt_R
+    can: 18
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Bacak_Ust_L
+    can: 30
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Bacak_Ust_R
+    can: 30
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Bacak_Alt_L
+    can: 25
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  - ad: Bacak_Alt_R
+    can: 25
+    carpan: 1
+    olumcul: 0
+    kirik: 2
+  isirmaHasari: 7
+  isirmaMenzili: 1
+  bacaksizHiz: 0.45
